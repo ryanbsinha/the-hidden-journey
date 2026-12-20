@@ -17,15 +17,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/RyanS2025/the-hidden-journey.git"
+    "url": "git+https://github.com/ryanbsinha/the-hidden-journey.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/RyanS2025/the-hidden-journey/issues"
+    "url": "https://github.com/ryanbsinha/the-hidden-journey/issues"
   },
-  "homepage": "https://github.com/RyanS2025/the-hidden-journey#readme",
+  "homepage": "https://github.com/ryanbsinha/the-hidden-journey#readme",
   "dependencies": {
     "@base-ui/react": "^1.4.1",
     "class-variance-authority": "^0.7.1",

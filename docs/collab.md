@@ -60,7 +60,7 @@ If both print a version number, you're good — skip to Step 2. If either says "
 In Terminal, navigate to where you want the project folder and run:
 
 ```
-git clone https://github.com/RyanS2025/the-hidden-journey.git
+git clone https://github.com/ryanbsinha/the-hidden-journey.git
 cd the-hidden-journey
 ```
 
